@@ -3,15 +3,15 @@ plugins {
 }
 
 android {
-    namespace 'com.kacho.whatsappguard'
+    namespace 'com.whatsappguard'
     compileSdk 31
 
     defaultConfig {
-        applicationId "com.kacho.whatsappguard"
-        minSdk 26
+        applicationId 'com.whatsappguard'
+        minSdk 21
         targetSdk 31
         versionCode 1
-        versionName "1.0"
+        versionName '1.0'
     }
 
     buildTypes {
@@ -20,9 +20,17 @@ android {
         }
     }
 
+    sourceSets {
+        main {
+            manifest.srcFile 'AndroidManifest.xml'
+            java.srcDirs = ['src']
+            res.srcDirs = ['res']
+        }
+    }
+
     compileOptions {
-        sourceCompatibility JavaVersion.VERSION_11
-        targetCompatibility JavaVersion.VERSION_11
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
     }
 }
 
